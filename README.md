@@ -54,6 +54,4 @@ Analyzed property demand segments
 
 
 
-syft lya les fichiers readme wajdin
 
-It seems like I can’t do more advanced data analysis right now. Please try again later. 
